@@ -10,4 +10,4 @@ This is a "library" that I wrote. It's a glorified, if exceptionably portable, f
 It just makes the argument code snippet for you. That's it. I promise you could write this yourself. It's so simple I might forget to upload it.
 
 ### scpugm (and test.py)
-These change your CPU's governor on a Linux system. Tested exclusively on Fedora Linux. test.py has a bit more functionality, I just couldn't be bothered to rename it.
+These change your CPU's governor on a Linux system. Sounds fancy; it's not. Tested exclusively on Fedora Linux. test.py has a bit more functionality, I just couldn't be bothered to rename it.
